@@ -12,8 +12,11 @@ Our SCSS file consists of `main.scss` the uses the partials `_colors.scss`, `_fo
 // Primary
 
 $primary-white: #FFFFFF;
+
 $primary-cgray: #6D6E70;
+
 $primary-rcred: #ED1B2E;
+
 $primary-black: #000000;
 
 // Neutrals
