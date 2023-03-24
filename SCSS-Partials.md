@@ -9,7 +9,7 @@ Our SCSS file consists of `main.scss` the uses the partials `_colors.scss`, `_fo
 
 __colors.scss_
 
-`// Primary
+`Primary
 
 $primary-white: #FFFFFF;
 $primary-cgray: #6D6E70;
