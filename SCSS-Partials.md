@@ -7,43 +7,17 @@ Our SCSS file consists of `main.scss` the uses the partials `_colors.scss`, `_fo
 
 ### Variables
 
+We use variables in our color and typography partials.
+
 **__colors.scss_**
 
-// Primary
+The colors used as variables are listed below in a screenshot that displays each color. Every color originates from the ARC design manual.
 
-$primary-white: #FFFFFF;
+![](https://i.imgur.com/9SRkRuZ.png)
 
-$primary-cgray: #6D6E70;
+**__typography.scss_**
 
-$primary-rcred: #ED1B2E;
+The fonts used as variables are listed below, also in a screenshot. These fonts also originate from the ARC design manual.
 
-$primary-black: #000000;
-
-// Neutrals
-
-$neutral-gray: #D7D7D8;
-
-$neutral-mgray: #9F9FA3;
-
-// Secondary
-
-$sec-khaki: #E2D7AC;
-
-$sec-sand: #B4A996;
-
-$sec-gold: #ECB731;
-
-$sec-sgreen: #8EC06C;
-
-$sec-fgreen: #537B35;
-
-$sec-lblue: #C4DFF6;
-
-$sec-sblue: #56A9D3;
-
-$sec-cblue: #0091CD;
-
-$sec-mblue: #004B79;
-
-$sec-dred: #7F181B;
+![](https://i.imgur.com/89y6oG4.png)
 
